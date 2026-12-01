@@ -1,0 +1,63 @@
+@import "tailwindcss";
+@import "@fontsource/biz-udpgothic/400.css";
+@import "@fontsource/biz-udpgothic/700.css";
+
+/* Colors and font used on the whole site.
+   Use them in classes like: bg-paper, text-ink, border-line, text-ai */
+@theme {
+  --font-sans: "BIZ UDPGothic", system-ui, sans-serif;
+  --color-paper: #ffffff; /* page background */
+  --color-mist: #f3f5f7; /* light gray panels */
+  --color-ink: #17202c; /* main text */
+  --color-muted: #5a6472; /* secondary text */
+  --color-line: #d8dde3; /* borders */
+  --color-ai: #1f4e79; /* 藍色 (indigo): links and buttons */
+  --color-ai-dark: #163a5c;
+  --color-shu: #b8372b; /* 朱色 (red): only for the name stamp */
+}
+
+html {
+  scroll-behavior: smooth;
+  /* leave space for the sticky header when jumping to a section */
+  scroll-padding-top: 5rem;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  line-height: 1.8;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-ai);
+  outline-offset: 2px;
+}
+
+/* The name stamp is "pressed" onto the page once when it loads */
+.stamp {
+  animation: press 0.5s ease-out 0.4s both;
+}
+
+@keyframes press {
+  from {
+    opacity: 0;
+    transform: scale(1.8) rotate(-20deg);
+  }
+  70% {
+    opacity: 1;
+    transform: scale(0.92) rotate(-6deg);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) rotate(-6deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .stamp {
+    animation: none;
+  }
+}
