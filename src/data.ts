@@ -13,7 +13,7 @@ export const profile = {
   photo: "/profile.jpg",
   role: { en: "Full-Stack Web Developer", ja: "フルスタックWebエンジニア" },
   location: { en: "Japan (can relocate to Tokyo)", ja: "日本在住（東京への転居可）" },
-  japanese: { en: "JLPT N2 (studying for N1)", ja: "JLPT N2（N1 勉強中）" },
+  japanese: { en: "Business conversation (studying for JLPT N1)", ja: "ビジネス会話レベル（JLPT N2 勉強中）" },
   english: { en: "Professional working proficiency", ja: "ビジネスレベル" },
   intro: {
     en: "I build web apps from the screen to the database: React and TypeScript on the front, Node.js, Express and PostgreSQL on the back. I care about apps that are easy to use and data that stays correct.",
