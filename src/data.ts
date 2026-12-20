@@ -11,7 +11,7 @@ export const profile = {
   nameEn: "Ahamed Shahid",
   nameKana: "アハメド シャヒド",
   photo: "/profile.jpg",
-  role: { en: "Full-Stack Web Developer", ja: "フルスタックWebエンジニア" },
+  role: { en: "Full-Stack Web Engineer", ja: "フルスタックWebエンジニア" },
   location: { en: "Japan (can relocate to Tokyo)", ja: "日本在住（東京への転居可）" },
   japanese: { en: "Business conversation (studying for JLPT N1)", ja: "ビジネス会話レベル（JLPT N1 勉強中）" },
   english: { en: "Professional working proficiency", ja: "ビジネスレベル" },
