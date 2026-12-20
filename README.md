@@ -1,8 +1,17 @@
 # Ahamed Shahid – Portfolio
 
-My portfolio site. Built with React, TypeScript and Tailwind CSS (Vite).
+My portfolio site: React, TypeScript, React Router and Tailwind CSS (Vite), in English and Japanese.
 
-## Run on your computer
+**Live:** https://ahamed-shahid.vercel.app
+
+## Sections
+
+Navbar (with a mobile menu) · Hero with designation, photo, resume buttons and social links · About ·
+Skills (logo grid) · Projects (cards + a details page for each) · Learning line (my unique section,
+drawn like a Tokyo train map) · Education · Experience · Blog (3 real stories) · Video resume ·
+Contact (email, phone, WhatsApp, email form) · Footer
+
+## Run locally
 
 ```bash
 npm install
@@ -13,32 +22,28 @@ Open http://localhost:5173
 
 ## Change the content
 
-All text (projects, skills, history, contact) is in **`src/data.ts`**.
-Each text has a Japanese (`ja`) and English (`en`) version.
+Everything you can read on the site is in **`src/data.ts`**.
 
-- Add your photo: put `profile.jpg` in the `public` folder, then set `photo: "/profile.jpg"` in `src/data.ts`.
-- Add a project: copy one block in the `projects` list and change it. The first project is shown large.
+- **Video resume:** upload the video to YouTube, then put its ID in `video.youtubeId`.
+- **Learning line:** when you finish a topic, change `currentTopic` to the next topic.
+- **Resume:** replace `public/Shahid_Ahamed_Resume.pdf` (keep the same name).
+- **Project images:** `public/projects/`.
+- **Default language:** `src/LangProvider.tsx` (`return "en"`).
 
 ## Folder structure
 
 ```
 src/
-  data.ts          all the text on the site
-  App.tsx          page layout + language switch
-  index.css        colors and font
-  components/
-    Header.tsx     top bar and 日本語/EN buttons
-    Profile.tsx    履歴書-style profile at the top
-    About.tsx      self introduction and strengths
-    Projects.tsx   projects
-    Learning.tsx   what I'm learning now
-    Skills.tsx     skills
-    History.tsx    work and education tables
-    Contact.tsx    contact links
-    Section.tsx    shared section heading
+  data.ts            all text, links, projects and blog posts
+  main.tsx           pages (routes)
+  LangProvider.tsx   English / Japanese switch
+  components/        one file per section (Hero, About, Skills, ...)
+  pages/             Home, ProjectDetail, BlogPost, NotFound
+public/
+  profile.jpg, Shahid_Ahamed_Resume.pdf, projects/*.jpg
 ```
 
 ## Deploy
 
-Push to GitHub, then on Vercel: Add New → Project → import this repo → Deploy.
-No settings or environment variables are needed.
+Vercel: import the repo, preset **Vite**, no environment variables needed.
+`vercel.json` sends every URL to `index.html`, so `/projects/eventhive` works on reload.
