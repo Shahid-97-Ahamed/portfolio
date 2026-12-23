@@ -25,7 +25,7 @@ export const profile = {
   phoneLink: "tel:+817014951995",
   whatsapp: "https://wa.me/817014951995",
   github: "https://github.com/Shahid-97-Ahamed",
-  linkedin: "https://www.linkedin.com/in/shahid-ahamed-493489275/",
+  linkedin: "https://www.linkedin.com/in/shahid-ahamed-dev/",
 };
 
 // ---------------------------------------------------------------- About
