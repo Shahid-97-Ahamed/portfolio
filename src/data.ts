@@ -125,7 +125,8 @@ export const learning: { topic: string; detail: Text }[] = [
   { topic: "Node.js", detail: { en: "Event loop, async code", ja: "イベントループ、非同期処理" } },
   { topic: "Express", detail: { en: "REST APIs, middleware, Zod", ja: "REST API、ミドルウェア、Zod" } },
   { topic: "PostgreSQL", detail: { en: "SQL, JOINs, indexes", ja: "SQL、JOIN、インデックス" } },
-  { topic: "Next.js / ORM", detail: { en: "Next.js and Drizzle ORM", ja: "Next.js と Drizzle ORM" } },
+    { topic: "Drizzle ORM", detail: { en: "Schema, migrations, type-safe queries", ja: "スキーマ、マイグレーション、型安全なクエリ" } },
+  { topic: "Next.js", detail: { en: "App Router, server components", ja: "App Router、サーバーコンポーネント" } },
   { topic: "Docker", detail: { en: "Containers, CI/CD", ja: "コンテナ、CI/CD" } },
 ];
 
