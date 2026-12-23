@@ -118,7 +118,7 @@ export const skills: { group: Text; items: Skill[] }[] = [
 // ---------------------------------------------------------------- Learning line
 // When you finish a topic, change ONLY this line to the next topic name.
 
-export const currentTopic = "PostgreSQL";
+export const currentTopic = "Drizzle ORM";
 
 export const learning: { topic: string; detail: Text }[] = [
   { topic: "TypeScript", detail: { en: "Types, generics, OOP", ja: "型、ジェネリクス、OOP" } },
